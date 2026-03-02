@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notas Minimalistas</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="module" src="/main.js" defer></script>
+</head>
+<body>
+  <div class="app-container">
+    <header class="glass-header">
+      <div class="logo">NexusNote</div>
+      <div class="actions">
+        <button id="clear-btn" class="glass-btn">Limpiar</button>
+        <button id="save-btn" class="glass-btn primary">Guardar Nota</button>
+      </div>
+    </header>
+    
+    <main class="editor-area">
+        <textarea id="note-editor" placeholder="En este entorno ultra-seguro, escribe tus ideas y notas aquí..."></textarea>
+    </main>
+    <footer class="glass-footer">
+        <span id="status-message">Motor Web Listo | Preparando conexión con Rust...</span>
+    </footer>
+  </div>
+</body>
+</html>
