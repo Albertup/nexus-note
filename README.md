@@ -22,7 +22,7 @@ Designed for writers, developers, and thinkers who find beauty in raw text and i
 - **Typography**: Google Fonts integration for a modern, high-end look.
 
 ## 📦 Getting Started
-1. Clone the repository: `git clone https://github.com/Albertup/editor-minimalista.git`
+1. Clone the repository: `git clone https://github.com/Albertup/nexus-note.git`
 2. Install dependencies: `npm install`
 3. Run the engine: `npm run dev`
 
